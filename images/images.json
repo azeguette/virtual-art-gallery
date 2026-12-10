@@ -1,48 +1,208 @@
 {
     "images": [
         {
-            "title": "Tercer Aniversario en los Andes",
-            "file": "image1.jpeg"
+            "title": "1",
+            "file": "1.JPEG"
         },
         {
-            "title": "There´s only me and you",
-            "file": "image10.jpeg"
+            "title": "2",
+            "file": "2.JPEG"
         },
         {
-            "title": "Ratatoille",
-            "file": "image11.jpeg"
+            "title": "3",
+            "file": "3.JPEG"
         },
         {
-            "title": "Lost in Translation",
-            "file": "image2.jpeg"
+            "title": "4",
+            "file": "4.JPG"
         },
         {
-            "title": "Llama Gemela",
-            "file": "image3.jpeg"
+            "title": "5",
+            "file": "5.JPEG"
         },
         {
-            "title": "Ruta del Cacao",
-            "file": "image4.jpeg"
+            "title": "6",
+            "file": "6.JPEG"
         },
         {
-            "title": "En Panamá City",
-            "file": "image5.jpeg"
+            "title": "7",
+            "file": "7.JPEG"
         },
         {
-            "title": "Besitos desde Cartagena",
-            "file": "image6.jpeg"
+            "title": "8",
+            "file": "8.JPEG"
         },
         {
-            "title": "Drinks Coquetos",
-            "file": "image7.jpeg"
+            "title": "9",
+            "file": "9.JPEG"
         },
         {
-            "title": "Son pololos, son pololos",
-            "file": "image8.jpeg"
+            "title": "10",
+            "file": "10.JPEG"
         },
         {
-            "title": "Primer día del 2026",
-            "file": "image9.jpeg"
+            "title": "11",
+            "file": "11.JPEG"
+        },
+        {
+            "title": "12",
+            "file": "12.JPEG"
+        },
+        {
+            "title": "13",
+            "file": "13.JPEG"
+        },
+        {
+            "title": "14",
+            "file": "14.JPEG"
+        },
+        {
+            "title": "",
+            "file": "15.jpg"
+        },
+        {
+            "title": "16",
+            "file": "16.JPEG"
+        },
+        {
+            "title": "17",
+            "file": "17.JPEG"
+        },
+        {
+            "title": "18",
+            "file": "18.JPG"
+        },
+        {
+            "title": "19",
+            "file": "19.JPEG"
+        },
+        {
+            "title": "20",
+            "file": "20.JPEG"
+        },
+        {
+            "title": "21",
+            "file": "21.JPEG"
+        },
+        {
+            "title": "22",
+            "file": "22.JPEG"
+        },
+        {
+            "title": "23",
+            "file": "23.JPEG"
+        },
+        {
+            "title": "",
+            "file": "24.jpg"
+        },
+        {
+            "title": "25",
+            "file": "25.JPEG"
+        },
+        {
+            "title": "26",
+            "file": "26.JPEG"
+        },
+        {
+            "title": "27",
+            "file": "27.JPEG"
+        },
+        {
+            "title": "28",
+            "file": "28.JPEG"
+        },
+        {
+            "title": "29",
+            "file": "29.JPEG"
+        },
+        {
+            "title": "30",
+            "file": "30.JPEG"
+        },
+        {
+            "title": "31",
+            "file": "31.JPEG"
+        },
+        {
+            "title": "32",
+            "file": "32.JPEG"
+        },
+        {
+            "title": "33",
+            "file": "33.JPEG"
+        },
+        {
+            "title": "34",
+            "file": "34.JPG"
+        },
+        {
+            "title": "35",
+            "file": "35.JPEG"
+        },
+        {
+            "title": "36",
+            "file": "36.JPEG"
+        },
+        {
+            "title": "37",
+            "file": "37.JPG"
+        },
+        {
+            "title": "38",
+            "file": "38.JPEG"
+        },
+        {
+            "title": "39",
+            "file": "39.JPEG"
+        },
+        {
+            "title": "40",
+            "file": "40.JPEG"
+        },
+        {
+            "title": "41",
+            "file": "41.JPEG"
+        },
+        {
+            "title": "42",
+            "file": "42.JPEG"
+        },
+        {
+            "title": "43",
+            "file": "43.JPEG"
+        },
+        {
+            "title": "44",
+            "file": "44.JPEG"
+        },
+        {
+            "title": "45",
+            "file": "45.JPEG"
+        },
+        {
+            "title": "",
+            "file": "46.jpg"
+        },
+        {
+            "title": "47",
+            "file": "47.JPEG"
+        },
+        {
+            "title": "48",
+            "file": "48.JPEG"
+        },
+        {
+            "title": "49",
+            "file": "49.JPG"
+        },
+        {
+            "title": "50",
+            "file": "50.JPEG"
+        },
+        {
+            "title": "51",
+            "file": "51.JPEG"
         }
     ]
 }
