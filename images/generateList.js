@@ -19,6 +19,11 @@ fs.readdir('./images', (err, files) => {
         !file.endsWith('.json')
     );
 
+    files.sort((a, b) => a.localeCompare(b, undefined, {
+        numeric: true,
+        sensitivity: 'base'
+    }));
+
     const list = files.map(file => {
         const previous = previousImages.find(img => img.file === file);
 
